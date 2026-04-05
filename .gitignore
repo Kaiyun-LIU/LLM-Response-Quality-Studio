@@ -1,0 +1,72 @@
+# ----------------------------
+# Frontend
+# ----------------------------
+/frontend/node_modules/
+/frontend/.pnp/
+/frontend/.pnp.js
+/frontend/coverage/
+/frontend/build/
+
+# Logs
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+
+# Misc
+/frontend/.DS_Store
+/frontend/.env.local
+/frontend/.env.development.local
+/frontend/.env.test.local
+/frontend/.env.production.local
+
+# ----------------------------
+# Root dependencies
+# ----------------------------
+/node_modules/
+
+# ----------------------------
+# Package manifests (per user request)
+# ----------------------------
+/package.json
+/package-lock.json
+
+# ----------------------------
+# Backend
+# ----------------------------
+
+# Virtual environments
+/backend/venv/
+/backend/.venv/
+venv/
+.venv/
+
+# Python cache files
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Python build / packaging
+*.egg-info/
+dist/
+build/
+
+# ----------------------------
+# Environment files
+# ----------------------------
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ----------------------------
+# VS Code & IDEA
+# ----------------------------
+.vscode/
+.idea/
+
+# ----------------------------
+# OS Junk
+# ----------------------------
+.DS_Store
